@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.20)
+project(KCD2DiceIntegration LANGUAGES CXX)
+
+find_package(Threads REQUIRED)
+add_subdirectory(../solver solver)
+add_library(dice_integration advisor.cpp diagnostic.cpp)
+target_link_libraries(dice_integration PUBLIC dice_solver Threads::Threads)
+target_include_directories(dice_integration PUBLIC .)
+add_executable(check_integration ../tests/check-integration.cpp)
+target_link_libraries(check_integration PRIVATE dice_integration)
+
+if(MSVC)
+    target_compile_options(dice_integration PRIVATE /W4 /permissive-)
+    target_compile_options(check_integration PRIVATE /W4 /permissive-)
+endif()
+
+add_executable(dice_advisor_host advisor_host.cpp)
+target_link_libraries(dice_advisor_host PRIVATE dice_integration)
+if(MSVC)
+    target_compile_options(dice_advisor_host PRIVATE /W4 /permissive-)
+endif()

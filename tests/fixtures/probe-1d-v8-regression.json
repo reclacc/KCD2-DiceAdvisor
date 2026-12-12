@@ -1,0 +1,8426 @@
+{
+  "schema": 1,
+  "source": "release_1_5-15693 v8 runtime",
+  "winning_ready_revisions": [
+    1,
+    8,
+    12,
+    16
+  ],
+  "winning_credit_revisions": [
+    6,
+    10,
+    14,
+    22
+  ],
+  "events": [
+    {
+      "event": "load_game"
+    },
+    {
+      "event": "dice_session_start",
+      "session": 1
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 7,
+        "overlapping_or_reentrant_entries": 0,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 0,
+        "cross_thread_roots": 0,
+        "owner_returns": 7,
+        "last_owner_return": {
+          "before_phase_rva": 66525696,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 1
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 9,
+        "overlapping_or_reentrant_entries": 1,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 1,
+        "cross_thread_roots": 0,
+        "owner_returns": 8,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 5,
+      "revision": 2
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 11,
+        "overlapping_or_reentrant_entries": 2,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 2,
+        "cross_thread_roots": 0,
+        "owner_returns": 9,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 3
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 13,
+        "overlapping_or_reentrant_entries": 3,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 3,
+        "cross_thread_roots": 0,
+        "owner_returns": 10,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 5,
+      "revision": 4
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 66526112,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        100,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 14,
+        "overlapping_or_reentrant_entries": 3,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 3,
+        "cross_thread_roots": 0,
+        "owner_returns": 11,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66526112
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 5
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "rolling",
+      "phase_rva": 66525696,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        100,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 4,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 15,
+        "overlapping_or_reentrant_entries": 3,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 3,
+        "cross_thread_roots": 0,
+        "owner_returns": 12,
+        "last_owner_return": {
+          "before_phase_rva": 66526112,
+          "after_phase_rva": 66525696
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 6
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        100,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 4,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 16,
+        "overlapping_or_reentrant_entries": 3,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 3,
+        "cross_thread_roots": 0,
+        "owner_returns": 13,
+        "last_owner_return": {
+          "before_phase_rva": 66525696,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 7
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        100,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 4,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 18,
+        "overlapping_or_reentrant_entries": 4,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 4,
+        "cross_thread_roots": 0,
+        "owner_returns": 14,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 4,
+      "revision": 8
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 66526112,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        200,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 4,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 19,
+        "overlapping_or_reentrant_entries": 4,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 4,
+        "cross_thread_roots": 0,
+        "owner_returns": 15,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66526112
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 9
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "rolling",
+      "phase_rva": 66525696,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        200,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 4,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 20,
+        "overlapping_or_reentrant_entries": 4,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 4,
+        "cross_thread_roots": 0,
+        "owner_returns": 16,
+        "last_owner_return": {
+          "before_phase_rva": 66526112,
+          "after_phase_rva": 66525696
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 10
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        200,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 4,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 21,
+        "overlapping_or_reentrant_entries": 4,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 4,
+        "cross_thread_roots": 0,
+        "owner_returns": 17,
+        "last_owner_return": {
+          "before_phase_rva": 66525696,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 11
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        200,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 4,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 23,
+        "overlapping_or_reentrant_entries": 5,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 5,
+        "cross_thread_roots": 0,
+        "owner_returns": 18,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 3,
+      "revision": 12
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 66526112,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        250,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 4,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 24,
+        "overlapping_or_reentrant_entries": 5,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 5,
+        "cross_thread_roots": 0,
+        "owner_returns": 19,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66526112
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 13
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "rolling",
+      "phase_rva": 66525696,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        250,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 25,
+        "overlapping_or_reentrant_entries": 5,
+        "native_roll_ordinal": 4,
+        "same_thread_reentries": 5,
+        "cross_thread_roots": 0,
+        "owner_returns": 20,
+        "last_owner_return": {
+          "before_phase_rva": 66526112,
+          "after_phase_rva": 66525696
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 14
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 66525280,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        250,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 27,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 4,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 21,
+        "last_owner_return": {
+          "before_phase_rva": 66525696,
+          "after_phase_rva": 66525280
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 15
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 66521384,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 28,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 4,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 22,
+        "last_owner_return": {
+          "before_phase_rva": 66525280,
+          "after_phase_rva": 66521384
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 16
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "rolling",
+      "phase_rva": 66525696,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 29,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 23,
+        "last_owner_return": {
+          "before_phase_rva": 66521384,
+          "after_phase_rva": 66525696
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 17
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 30,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 24,
+        "last_owner_return": {
+          "before_phase_rva": 66525696,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 18
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 74707400,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 31,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 25,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 74707400
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 19
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 32,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 26,
+        "last_owner_return": {
+          "before_phase_rva": 74707400,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 20
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 66526112,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        50
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 33,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 27,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66526112
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 21
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "rolling",
+      "phase_rva": 66525696,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        50
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 34,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 28,
+        "last_owner_return": {
+          "before_phase_rva": 66526112,
+          "after_phase_rva": 66525696
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 22
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        50
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 35,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 29,
+        "last_owner_return": {
+          "before_phase_rva": 66525696,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 23
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 74707400,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        50
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 36,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 30,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 74707400
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 24
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        50
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 37,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 31,
+        "last_owner_return": {
+          "before_phase_rva": 74707400,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 25
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 74707400,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        50
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 38,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 32,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 74707400
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 26
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 74707400,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        50
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 39,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 33,
+        "last_owner_return": {
+          "before_phase_rva": 74707400,
+          "after_phase_rva": 74707400
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 27
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 74707400,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        50
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 40,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 34,
+        "last_owner_return": {
+          "before_phase_rva": 74707400,
+          "after_phase_rva": 74707400
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 28
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 74707400,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        50
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 41,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 35,
+        "last_owner_return": {
+          "before_phase_rva": 74707400,
+          "after_phase_rva": 74707400
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 29
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        50
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 42,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 36,
+        "last_owner_return": {
+          "before_phase_rva": 74707400,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 30
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 66526112,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        1350
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 43,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 37,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66526112
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 31
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "rolling",
+      "phase_rva": 66525696,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        1350
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 44,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 38,
+        "last_owner_return": {
+          "before_phase_rva": 66526112,
+          "after_phase_rva": 66525696
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 32
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        1350
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 45,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 39,
+        "last_owner_return": {
+          "before_phase_rva": 66525696,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 33
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 74707400,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        1350
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 46,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 40,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 74707400
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 34
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        1350
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 47,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 41,
+        "last_owner_return": {
+          "before_phase_rva": 74707400,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 35
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 74707400,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        1350
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 48,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 42,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 74707400
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 36
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        1350
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 49,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 43,
+        "last_owner_return": {
+          "before_phase_rva": 74707400,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 37
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 74707400,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        1350
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 50,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 44,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 74707400
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 38
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 74707400,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        1350
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 51,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 45,
+        "last_owner_return": {
+          "before_phase_rva": 74707400,
+          "after_phase_rva": 74707400
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 39
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 74707400,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        1350
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 52,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 46,
+        "last_owner_return": {
+          "before_phase_rva": 74707400,
+          "after_phase_rva": 74707400
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 40
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 74707400,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        1350
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 53,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 47,
+        "last_owner_return": {
+          "before_phase_rva": 74707400,
+          "after_phase_rva": 74707400
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 41
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        1350
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 54,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 48,
+        "last_owner_return": {
+          "before_phase_rva": 74707400,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 42
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "passing",
+      "phase_rva": 66524864,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        1900
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 55,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 49,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66524864
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 43
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 66521384,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        1900
+      ],
+      "turn_points": [
+        0,
+        1900
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 56,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 50,
+        "last_owner_return": {
+          "before_phase_rva": 66524864,
+          "after_phase_rva": 66521384
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 44
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 66520968,
+      "input_state": 5,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        1900
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 57,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 0,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 51,
+        "last_owner_return": {
+          "before_phase_rva": 66521384,
+          "after_phase_rva": 66520968
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 45
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 1,
+      "phase": "unknown",
+      "phase_rva": 66520552,
+      "input_state": 6,
+      "active_player": 1,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        1900
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.2,
+            0.0666667,
+            0.4,
+            0.0666667,
+            0.0666667,
+            0.2
+          ]
+        },
+        {
+          "id": 1,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.25,
+            0.125,
+            0.125,
+            0.125,
+            0.1875,
+            0.1875
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 58,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 0,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 52,
+        "last_owner_return": {
+          "before_phase_rva": 66520968,
+          "after_phase_rva": 66520552
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 46
+    },
+    {
+      "event": "dice_session_end",
+      "session": 1,
+      "reason": "updates_stopped",
+      "contended_calls": 0,
+      "hook_call_overlaps": 0,
+      "discarded_captures": 0
+    },
+    {
+      "event": "load_game"
+    },
+    {
+      "event": "dice_session_start",
+      "session": 2
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 4,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 65,
+        "overlapping_or_reentrant_entries": 6,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 6,
+        "cross_thread_roots": 0,
+        "owner_returns": 59,
+        "last_owner_return": {
+          "before_phase_rva": 66525696,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 1
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 4,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 67,
+        "overlapping_or_reentrant_entries": 7,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 7,
+        "cross_thread_roots": 0,
+        "owner_returns": 60,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 5,
+      "revision": 2
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 4,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 69,
+        "overlapping_or_reentrant_entries": 8,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 8,
+        "cross_thread_roots": 0,
+        "owner_returns": 61,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 4,
+      "revision": 3
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 4,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 71,
+        "overlapping_or_reentrant_entries": 9,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 9,
+        "cross_thread_roots": 0,
+        "owner_returns": 62,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 3,
+      "revision": 4
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 4,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 73,
+        "overlapping_or_reentrant_entries": 10,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 10,
+        "cross_thread_roots": 0,
+        "owner_returns": 63,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 2,
+      "revision": 5
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "unknown",
+      "phase_rva": 66526112,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        700,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 3,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 4,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 74,
+        "overlapping_or_reentrant_entries": 10,
+        "native_roll_ordinal": 1,
+        "same_thread_reentries": 10,
+        "cross_thread_roots": 0,
+        "owner_returns": 64,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66526112
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 6
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "rolling",
+      "phase_rva": 66525696,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        700,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 75,
+        "overlapping_or_reentrant_entries": 10,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 10,
+        "cross_thread_roots": 0,
+        "owner_returns": 65,
+        "last_owner_return": {
+          "before_phase_rva": 66526112,
+          "after_phase_rva": 66525696
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 7
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        700,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 76,
+        "overlapping_or_reentrant_entries": 10,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 10,
+        "cross_thread_roots": 0,
+        "owner_returns": 66,
+        "last_owner_return": {
+          "before_phase_rva": 66525696,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 8
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        700,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 78,
+        "overlapping_or_reentrant_entries": 11,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 11,
+        "cross_thread_roots": 0,
+        "owner_returns": 67,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 1,
+      "revision": 9
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "unknown",
+      "phase_rva": 66526112,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        800,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 6,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 79,
+        "overlapping_or_reentrant_entries": 11,
+        "native_roll_ordinal": 2,
+        "same_thread_reentries": 11,
+        "cross_thread_roots": 0,
+        "owner_returns": 68,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66526112
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 10
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "rolling",
+      "phase_rva": 66525696,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        800,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 80,
+        "overlapping_or_reentrant_entries": 11,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 11,
+        "cross_thread_roots": 0,
+        "owner_returns": 69,
+        "last_owner_return": {
+          "before_phase_rva": 66526112,
+          "after_phase_rva": 66525696
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 11
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        800,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 81,
+        "overlapping_or_reentrant_entries": 11,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 11,
+        "cross_thread_roots": 0,
+        "owner_returns": 70,
+        "last_owner_return": {
+          "before_phase_rva": 66525696,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 12
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        800,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 83,
+        "overlapping_or_reentrant_entries": 12,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 12,
+        "cross_thread_roots": 0,
+        "owner_returns": 71,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 6,
+      "revision": 13
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "unknown",
+      "phase_rva": 66526112,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        850,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 6,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 84,
+        "overlapping_or_reentrant_entries": 12,
+        "native_roll_ordinal": 3,
+        "same_thread_reentries": 12,
+        "cross_thread_roots": 0,
+        "owner_returns": 72,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66526112
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 14
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "rolling",
+      "phase_rva": 66525696,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        850,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 85,
+        "overlapping_or_reentrant_entries": 12,
+        "native_roll_ordinal": 4,
+        "same_thread_reentries": 12,
+        "cross_thread_roots": 0,
+        "owner_returns": 73,
+        "last_owner_return": {
+          "before_phase_rva": 66526112,
+          "after_phase_rva": 66525696
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 15
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        850,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 86,
+        "overlapping_or_reentrant_entries": 12,
+        "native_roll_ordinal": 4,
+        "same_thread_reentries": 12,
+        "cross_thread_roots": 0,
+        "owner_returns": 74,
+        "last_owner_return": {
+          "before_phase_rva": 66525696,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 16
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        850,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 88,
+        "overlapping_or_reentrant_entries": 13,
+        "native_roll_ordinal": 4,
+        "same_thread_reentries": 13,
+        "cross_thread_roots": 0,
+        "owner_returns": 75,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 5,
+      "revision": 17
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        850,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 90,
+        "overlapping_or_reentrant_entries": 14,
+        "native_roll_ordinal": 4,
+        "same_thread_reentries": 14,
+        "cross_thread_roots": 0,
+        "owner_returns": 76,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 4,
+      "revision": 18
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        850,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 92,
+        "overlapping_or_reentrant_entries": 15,
+        "native_roll_ordinal": 4,
+        "same_thread_reentries": 15,
+        "cross_thread_roots": 0,
+        "owner_returns": 77,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 3,
+      "revision": 19
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        850,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 94,
+        "overlapping_or_reentrant_entries": 16,
+        "native_roll_ordinal": 4,
+        "same_thread_reentries": 16,
+        "cross_thread_roots": 0,
+        "owner_returns": 78,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 2,
+      "revision": 20
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "player_turn",
+      "phase_rva": 66523616,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": true,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        850,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 1,
+          "state": 1,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 96,
+        "overlapping_or_reentrant_entries": 17,
+        "native_roll_ordinal": 4,
+        "same_thread_reentries": 17,
+        "cross_thread_roots": 0,
+        "owner_returns": 79,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66523616
+        }
+      },
+      "next_roll_count_if_selection_scores": 1,
+      "revision": 21
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "passing",
+      "phase_rva": 66524864,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        0,
+        0
+      ],
+      "turn_points": [
+        1550,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 1,
+          "state": 2,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 97,
+        "overlapping_or_reentrant_entries": 17,
+        "native_roll_ordinal": 4,
+        "same_thread_reentries": 17,
+        "cross_thread_roots": 0,
+        "owner_returns": 80,
+        "last_owner_return": {
+          "before_phase_rva": 66523616,
+          "after_phase_rva": 66524864
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 22
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "unknown",
+      "phase_rva": 66521384,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        1550,
+        0
+      ],
+      "turn_points": [
+        1550,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 98,
+        "overlapping_or_reentrant_entries": 17,
+        "native_roll_ordinal": 4,
+        "same_thread_reentries": 17,
+        "cross_thread_roots": 0,
+        "owner_returns": 81,
+        "last_owner_return": {
+          "before_phase_rva": 66524864,
+          "after_phase_rva": 66521384
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 23
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "unknown",
+      "phase_rva": 66520968,
+      "input_state": 5,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        1550,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 99,
+        "overlapping_or_reentrant_entries": 17,
+        "native_roll_ordinal": 0,
+        "same_thread_reentries": 17,
+        "cross_thread_roots": 0,
+        "owner_returns": 82,
+        "last_owner_return": {
+          "before_phase_rva": 66521384,
+          "after_phase_rva": 66520968
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 24
+    },
+    {
+      "event": "dice_snapshot",
+      "session": 2,
+      "phase": "unknown",
+      "phase_rva": 66520552,
+      "input_state": 6,
+      "active_player": 0,
+      "ready_to_select": false,
+      "target": 1500,
+      "scores": [
+        1550,
+        0
+      ],
+      "turn_points": [
+        0,
+        0
+      ],
+      "dice": [
+        {
+          "id": 0,
+          "face": 2,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.0555556,
+            0.277778,
+            0.333333,
+            0.111111,
+            0.111111,
+            0.111111
+          ]
+        },
+        {
+          "id": 1,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.222222,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.111111,
+            0.333333
+          ]
+        },
+        {
+          "id": 2,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 3,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 4,
+          "face": 5,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        },
+        {
+          "id": 5,
+          "face": 1,
+          "state": 0,
+          "joker_side": false,
+          "side_weights": [
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667,
+            0.166667
+          ]
+        }
+      ],
+      "transition_observation": {
+        "dispatcher_entries": 100,
+        "overlapping_or_reentrant_entries": 17,
+        "native_roll_ordinal": 0,
+        "same_thread_reentries": 17,
+        "cross_thread_roots": 0,
+        "owner_returns": 83,
+        "last_owner_return": {
+          "before_phase_rva": 66520968,
+          "after_phase_rva": 66520552
+        }
+      },
+      "next_roll_count_if_selection_scores": null,
+      "revision": 25
+    },
+    {
+      "event": "dice_session_end",
+      "session": 2,
+      "reason": "updates_stopped",
+      "contended_calls": 0,
+      "hook_call_overlaps": 0,
+      "discarded_captures": 0
+    }
+  ]
+}
