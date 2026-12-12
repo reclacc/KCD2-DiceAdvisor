@@ -116,8 +116,25 @@ bool ignoreOpponentBadge(const dice::diagnostic::Badge& badge)
 }
 #endif
 
+#ifdef DICE_ADVISOR_V16
+bool inactiveHeadstartAgainstDefence(const std::array<dice::diagnostic::Badge, 2>& badges)
+{
+    const auto& player = badges[0];
+    const auto& opponent = badges[1];
+    // Confirmed buy-in matchup: cancellation clears the Headstart operand.
+    // Defence can only cancel that equipped badge and cannot alter scoring
+    // while its sole target is inactive. The ready frame supplies the scores.
+    return player.equipped == true && player.type == 0 && player.subtype == 0 &&
+           player.rawCounter == 0 && opponent.equipped == true &&
+           opponent.type == 0 && opponent.subtype == 2 && opponent.rawCounter == 1;
+}
+#endif
+
 ai::Effects observedEffects(const std::array<dice::diagnostic::Badge, 2>& badges)
 {
+#ifdef DICE_ADVISOR_V16
+    if (inactiveHeadstartAgainstDefence(badges)) return ai::Effects::none;
+#endif
     bool headstart = false;
     for (const auto& badge : badges) {
 #ifdef DICE_ADVISOR_V15
@@ -260,6 +277,10 @@ bool adviseCopy(const std::array<dice::diagnostic::Badge, 2>& badges, Verify ver
 #ifdef DICE_ADVISOR_V15
         const bool approximate = ignoreOpponentBadge(badges[1]);
         fields << ",\"approximate\":" << (approximate ? "true" : "false");
+#ifdef DICE_ADVISOR_V16
+        if (inactiveHeadstartAgainstDefence(badges))
+            fields << ",\"badge_interaction\":\"tin_headstart_inactive_against_tin_defence\"";
+#endif
         if (approximate) {
             fields << ",\"ignored_opponent_badge\":{\"type\":0,\"subtype\":5,\"name\":\"tin_doppelganger\"}";
         }
@@ -517,6 +538,32 @@ bool testAdvice()
     }
     if (!owner->done || owner->key.game == approximateKey.game ||
         !std::strstr(owner->text.data(), "unsupported badge")) return false;
+#ifdef DICE_ADVISOR_V16
+    const auto blockedKey = owner->key;
+    badges[0].rawCounter = 0;
+    if (observedEffects(badges) != ai::Effects::none) return false;
+    auto unknown = badges;
+    unknown[0].rawCounter.reset();
+    if (observedEffects(unknown) != ai::Effects::unsupported) return false;
+    unknown = badges;
+    unknown[1].type = 1;
+    if (observedEffects(unknown) != ai::Effects::unsupported) return false;
+    unknown = badges;
+    unknown[0].subtype = 5;
+    if (observedEffects(unknown) != ai::Effects::unsupported) return false;
+    s.score[0] = 0;
+    const int defenceFaces[]{6, 4, 5, 1, 4, 5};
+    for (int i = 0; i < 6; ++i) s.dice[i].face = defenceFaces[i];
+    const auto defenceDeadline = GetTickCount64() + 5000;
+    while ((owner->key == blockedKey || !owner->done) && GetTickCount64() < defenceDeadline) {
+        tick(true);
+        Sleep(1);
+    }
+    if (!owner->done || owner->key.game == blockedKey.game || owner->math.player != 0 ||
+        owner->math.effects != ai::Effects::none ||
+        !std::strstr(owner->text.data(), "Combination +") ||
+        std::strstr(owner->text.data(), "Approximate advice")) return false;
+#endif
 #endif
     owner = nullptr;
     return success;

@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.2-alpha
+
+- Restore normal recommendations after the confirmed Tin Headstart versus Tin Defence cancellation, using the recorded score.
+- Verified in game: 60 non-approximate recommendations, no solver refusals, final score 4000:1050.
+- Other Defence interactions remain gated. The previous Tin Doppelganger approximation is still available. In-game shutdown remains unconfirmed.
+
 ## v0.1.1-alpha
 
 - Enable approximate advice against Tin Doppelganger with a compatible player badge. Show the omitted opponent effect in the overlay and JSONL.

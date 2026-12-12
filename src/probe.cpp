@@ -142,7 +142,9 @@ void onMessage(KCSE::Message* message) noexcept
 } // namespace
 
 KCSE_EXPORT KCSE::PluginVersionData KCSEPlugin_Version{
-#if defined(DICE_ADVISOR_V15)
+#if defined(DICE_ADVISOR_V16)
+    KCSE::PluginVersionData::kDataVersion, 16,
+#elif defined(DICE_ADVISOR_V15)
     KCSE::PluginVersionData::kDataVersion, 15,
 #elif defined(DICE_ADVISOR_V14)
     KCSE::PluginVersionData::kDataVersion, 14,

@@ -1,6 +1,6 @@
 # KCD2 Dice Advisor
 
-[Русский](README.ru.md) · [Alpha release](https://github.com/reclacc/KCD2-DiceAdvisor/releases/tag/v0.1.1-alpha) · [Changelog](CHANGELOG.md)
+[Русский](README.ru.md) · [Alpha release](https://github.com/reclacc/KCD2-DiceAdvisor/releases/tag/v0.1.2-alpha) · [Changelog](CHANGELOG.md)
 
 A read-only in-game dice advisor for Kingdom Come: Deliverance II. It recommends dice to select and whether to score and continue or pass. It shows the combination score, projected banked score, and bust risk when applicable. Move the cursor over a die to see **SELECT**, **KEEP SELECTED**, **DESELECT**, or **SKIP**. The player makes every move.
 
@@ -20,7 +20,7 @@ Edit `kcd2_dice_advisor.ini` beside the DLL and restart the game. The alpha ship
 ## Alpha limits
 
 - A no-badge match, cursor prompts, and a partial reroll were verified in game.
-- Tin Headstart uses the recorded score. Advice against a Tin Doppelganger opponent is marked approximate because the opponent effect is omitted. This matchup was verified in game. Defence rejection was verified offline. Other unverified effects and joker weights still block advice. See the [badge catalogue](docs/BADGE-CATALOG.md).
+- Tin Headstart uses the recorded score. Advice against a Tin Doppelganger opponent is marked approximate because the opponent effect is omitted. This matchup was verified in game. Normal advice after Tin Defence cancels Tin Headstart was verified in game for this exact pairing. Other unverified effects and joker weights still block advice. See the [badge catalogue](docs/BADGE-CATALOG.md).
 - The current native font renders Cyrillic as squares. Use `Language=en`.
 - Shutdown callbacks were unobserved in the tested exit path.
 
@@ -29,11 +29,11 @@ Edit `kcd2_dice_advisor.ini` beside the DLL and restart the game. The alpha ship
 Use Visual Studio 2022 with MSVC x64 and CMake 3.29 or later.
 
 ```powershell
-git checkout v0.1.1-alpha
-cmake -S . -B build/probe-v15 -A x64 -DDICE_ADVISOR_V15=ON
-cmake --build build/probe-v15 --config Release --target kcd2_dice_advisor
+git checkout v0.1.2-alpha
+cmake -S . -B build/probe-v16 -A x64 -DDICE_ADVISOR_V16=ON
+cmake --build build/probe-v16 --config Release --target kcd2_dice_advisor
 ```
 
-The DLL is produced in `build/probe-v15/Release/`. The release ZIP includes the corresponding build sources.
+The DLL is produced in `build/probe-v16/Release/`. The release ZIP includes the corresponding build sources.
 
 Licensed under [GPL-3.0](LICENSE). See the [third-party notices](third_party/kcse/NOTICE.md) for the KCSE ABI header and AutoDice-derived read-only signatures.
