@@ -15,6 +15,10 @@ struct Owner {
     ai::Worker worker{process, settings};
     ai::Key key{};
     ai::MathState math{};
+#ifdef DICE_ADVISOR_V15
+    std::array<dice::diagnostic::Badge, 2> observedBadges{};
+    uint64_t observedSession{}, cacheGeneration{};
+#endif
     uint64_t epoch{}, generation{}, stamp{}, revision{}, token{}, sequence{};
     bool done{};
     unsigned logged{};
@@ -103,10 +107,22 @@ bool startSolver() noexcept
 }
 
 #ifdef DICE_ADVISOR_V14
+#ifdef DICE_ADVISOR_V15
+bool ignoreOpponentBadge(const dice::diagnostic::Badge& badge)
+{
+    // Tin Doppelganger doubles its holder's last throw. Only the opponent's
+    // future scoring is omitted from the race model.
+    return badge.equipped == true && badge.type == 0 && badge.subtype == 5;
+}
+#endif
+
 ai::Effects observedEffects(const std::array<dice::diagnostic::Badge, 2>& badges)
 {
     bool headstart = false;
     for (const auto& badge : badges) {
+#ifdef DICE_ADVISOR_V15
+        if (&badge == &badges[1] && ignoreOpponentBadge(badge)) continue;
+#endif
         if (badge.equipped == false && badge.emptyItemHandle) continue;
         if (badge.equipped == true && badge.type == 0 && badge.subtype == 0) {
             headstart = true;
@@ -164,7 +180,12 @@ bool adviseCopy(const std::array<dice::diagnostic::Badge, 2>& badges, Verify ver
                inventoryFence.current(ticket) && dispatchStamp.load() == s.transitions->stamp;
     };
     if (!current()) return false;
-    const bool same = o.key.math && o.key.game == session && o.revision == baseRevision &&
+#ifdef DICE_ADVISOR_V15
+    const bool sameContext = o.observedSession == session && o.observedBadges == badges;
+#else
+    const bool sameContext = o.key.game == session;
+#endif
+    const bool same = o.key.math && sameContext && o.revision == baseRevision &&
         o.epoch == epoch && o.generation == call.resetGeneration() && o.token == s.transitions->modelToken &&
         o.stamp == s.transitions->stamp && o.math == math;
     std::optional<ai::Result> result;
@@ -191,9 +212,19 @@ bool adviseCopy(const std::array<dice::diagnostic::Badge, 2>& badges, Verify ver
     if (!same) {
         o.cancel();
         // Internal nonzero observation namespaces, no native turn/roll claim.
-        ai::Key key{o.process, session, session, baseRevision, ++o.sequence};
+#ifdef DICE_ADVISOR_V15
+        const auto cacheGeneration = o.cacheGeneration + !sameContext;
+#else
+        const auto cacheGeneration = session;
+#endif
+        ai::Key key{o.process, cacheGeneration, session, baseRevision, ++o.sequence};
         if (!o.worker.trySubmit({key, math, 0, {}})) return false;
         o.key = key;
+#ifdef DICE_ADVISOR_V15
+        o.observedSession = session;
+        o.observedBadges = badges;
+        o.cacheGeneration = cacheGeneration;
+#endif
         o.math = math;
         o.epoch = epoch;
         o.generation = call.resetGeneration();
@@ -226,6 +257,13 @@ bool adviseCopy(const std::array<dice::diagnostic::Badge, 2>& badges, Verify ver
     const bool ready = result->status == ai::Status::ready && !result->actions.empty();
     if (ready) {
         const auto& a = result->actions.front();
+#ifdef DICE_ADVISOR_V15
+        const bool approximate = ignoreOpponentBadge(badges[1]);
+        fields << ",\"approximate\":" << (approximate ? "true" : "false");
+        if (approximate) {
+            fields << ",\"ignored_opponent_badge\":{\"type\":0,\"subtype\":5,\"name\":\"tin_doppelganger\"}";
+        }
+#endif
         using kcd2::solver::ActionKind;
         if (a.kind != ActionKind::roll && a.kind != ActionKind::bank) return true;
         if (!a.points) return false;
@@ -236,6 +274,9 @@ bool adviseCopy(const std::array<dice::diagnostic::Badge, 2>& badges, Verify ver
 #endif
         std::ostringstream hint;
         hint.imbue(std::locale::classic());
+#ifdef DICE_ADVISOR_V15
+        if (approximate) hint << "Approximate advice: opponent badge ignored\n";
+#endif
 #ifdef DICE_ADVISOR_V13
         const bool ru = advisorOptions.russian;
         hint << (ru ? "РљРѕСЃС‚Рё (" : "Dice (") << a.ids.size() << "):";
@@ -369,6 +410,19 @@ bool testAdvice()
     if (observedEffects(badgeProbe) != ai::Effects::resolvedHeadstart) return false;
     badgeProbe[0].subtype = 2;
     if (observedEffects(badgeProbe) != ai::Effects::unsupported) return false;
+#ifdef DICE_ADVISOR_V15
+    badgeProbe[0].subtype = 0;
+    badgeProbe[1].equipped = true;
+    badgeProbe[1].type = 0;
+    badgeProbe[1].subtype = 5;
+    if (observedEffects(badgeProbe) != ai::Effects::resolvedHeadstart) return false;
+    badgeProbe[1].subtype = 2;
+    if (observedEffects(badgeProbe) != ai::Effects::unsupported) return false;
+    badgeProbe[1].equipped.reset();
+    if (observedEffects(badgeProbe) != ai::Effects::unknown) return false;
+    badgeProbe[0].subtype = 5;
+    if (observedEffects(badgeProbe) != ai::Effects::unsupported) return false;
+#endif
     ai::MathState joker{};
     joker.ready = true;
     joker.effects = ai::Effects::none;
@@ -433,6 +487,36 @@ bool testAdvice()
         )) return false;
     invalidateSolver();
     if (owner->uiFresh) return false;
+#endif
+#ifdef DICE_ADVISOR_V15
+    s.target = 4000;
+    s.score[0] = 200;
+    const int liveFaces[]{6, 6, 5, 3, 6, 5};
+    for (int i = 0; i < 6; ++i) s.dice[i].face = liveFaces[i];
+    for (int i = 0; i < 2; ++i) {
+        badges[i].equipped = true;
+        badges[i].emptyItemHandle = false;
+        badges[i].type = 0;
+        badges[i].subtype = i == 0 ? 0 : 5;
+        badges[i].rawCounter = 1;
+    }
+    const auto previousCache = owner->cacheGeneration;
+    const auto liveDeadline = GetTickCount64() + 5000;
+    while ((!owner->key.math || !owner->done) && GetTickCount64() < liveDeadline) {
+        tick(true);
+        Sleep(1);
+    }
+    if (!owner->done || owner->cacheGeneration == previousCache || owner->math.player != 200 ||
+        !std::strstr(owner->text.data(), "Approximate advice: opponent badge ignored"))
+        return false;
+    const auto approximateKey = owner->key;
+    badges[1].subtype = 2;
+    while ((owner->key == approximateKey || !owner->done) && GetTickCount64() < liveDeadline) {
+        tick(true);
+        Sleep(1);
+    }
+    if (!owner->done || owner->key.game == approximateKey.game ||
+        !std::strstr(owner->text.data(), "unsupported badge")) return false;
 #endif
     owner = nullptr;
     return success;

@@ -1,3 +1,3 @@
 # Release status
 
-Alpha v0.1.0: gameplay-tested read-only dice recommendations and cursor guidance. Shutdown and live badge cases are pending. The release includes the v14 DLL and its corresponding build source.
+v0.1.1-alpha (v15): 569 events, 213 snapshots and 45 matching approximate recommendations in the live test. Defence rejection verified offline. Shutdown remains unconfirmed.

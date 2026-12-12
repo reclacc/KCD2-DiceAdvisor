@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.1-alpha
+
+- Enable approximate advice against Tin Doppelganger with a compatible player badge. Show the omitted opponent effect in the overlay and JSONL.
+- Keep the Tin Headstart bonus in the recorded score and invalidate advice and cache context when badge observations change.
+- Verified in game: 45 approximate recommendations with matching dice IDs and faces. Defence rejection was verified offline. In-game shutdown remains unconfirmed.
+
 ## v0.1.0-alpha
 
 - First gameplay-tested, read-only in-game release for Steam 1.5.6 build release_1_5-15693 and KCSE v1.
